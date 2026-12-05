@@ -1,0 +1,162 @@
+<!DOCTYPE html><html lang="zh-Hans" data-script="simp"> <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="color-scheme" content="light dark"><script>
+  try {
+    var savedTheme = localStorage.getItem('color-scheme');
+    if (savedTheme === 'light' || savedTheme === 'dark') {
+      document.querySelector('meta[name="color-scheme"]').content = savedTheme;
+    }
+    var savedScript = localStorage.getItem('wfz-script');
+    if (savedScript === 'hant') {
+      document.documentElement.lang = 'zh-Hant';
+      document.documentElement.dataset.script = 'hant';
+    } else {
+      document.documentElement.lang = 'zh-Hans';
+      document.documentElement.dataset.script = 'simp';
+    }
+  } catch (e) {}
+</script><title>题材：讽世（48首）｜王梵志诗集</title><meta name="description" content="王梵志诗集中收录的“讽世”主题诗作共 48 首，提供原诗、写本来源与征引检索。"><link rel="canonical" href="https://wangfanzhi.xingzuoshe.cn/tags/%E8%AE%BD%E4%B8%96/"><link rel="sitemap" href="/sitemap-index.xml"><link rel="icon" type="image/svg+xml" href="/favicon.svg"><meta property="og:site_name" content="王梵志诗集"><meta property="og:type" content="website"><meta property="og:title" content="题材：讽世（48首）｜王梵志诗集"><meta property="og:description" content="王梵志诗集中收录的“讽世”主题诗作共 48 首，提供原诗、写本来源与征引检索。"><meta property="og:url" content="https://wangfanzhi.xingzuoshe.cn/tags/%E8%AE%BD%E4%B8%96/"><meta property="og:locale" content="zh_CN"><meta name="twitter:card" content="summary"><meta name="twitter:title" content="题材：讽世（48首）｜王梵志诗集"><meta name="twitter:description" content="王梵志诗集中收录的“讽世”主题诗作共 48 首，提供原诗、写本来源与征引检索。"><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8640171181637141" crossorigin="anonymous"></script><link rel="stylesheet" href="/_astro/about.Dv1fq3Sq.css"></head> <body> <a href="#main-content" class="skip-link visually-hidden">跳过导航直达正文</a> <header class="site-header"> <div class="container header-inner"> <a href="/" class="site-brand"> <span class="brand-seal" aria-hidden="true">梵</span> <span data-simp="王梵志诗集" data-hant="王梵志詩集">王梵志诗集</span> </a> <nav aria-label="主导航"> <ul class="nav-links"> <li> <a href="/" data-simp="总览" data-hant="總覽"> 总览 </a> </li><li> <a href="/volumes/" data-simp="分卷目录" data-hant="分卷目錄"> 分卷目录 </a> </li><li> <a href="/citations/" data-simp="征引汇编" data-hant="徵引彙編"> 征引汇编 </a> </li><li> <a href="/search/" data-simp="全文检索" data-hant="全文檢索"> 全文检索 </a> </li><li> <a href="/about/" data-simp="版本体例" data-hant="版本體例"> 版本体例 </a> </li> </ul> </nav> <div class="header-actions"> <button type="button" id="open-search-modal" class="btn-ghost" aria-label="打开全站检索"> <span data-simp="检索" data-hant="檢索">检索</span> <kbd class="kbd-hint">/</kbd> </button> <button type="button" id="script-toggle" class="btn-ghost" aria-pressed="false" aria-label="切换简体或繁体中文">
+简 / 繁
+</button> <button type="button" class="btn-ghost" popovertarget="reading-settings" aria-label="打开显示设置">
+外观
+</button> </div> </div> </header> <div id="reading-settings" popover="auto" aria-label="显示设置"> <h2 class="settings-title" data-simp="阅读与外观设置" data-hant="閱讀與外觀設置">阅读与外观设置</h2> <div class="settings-group"> <span class="settings-label">配色方案</span> <div class="segmented" role="group" aria-label="配色方案"> <button type="button" data-theme-choice="system" aria-pressed="true">跟随系统</button> <button type="button" data-theme-choice="light" aria-pressed="false">宣纸浅色</button> <button type="button" data-theme-choice="dark" aria-pressed="false">古墨深色</button> </div> </div> </div> <dialog id="search-dialog" class="search-dialog" aria-labelledby="search-dialog-title" closedby="any"> <div class="dialog-header"> <h2 id="search-dialog-title" data-simp="全站检索王梵志诗集" data-hant="全站檢索王梵志詩集">全站检索王梵志诗集</h2> <form method="dialog"> <button type="submit" class="btn-ghost" aria-label="关闭检索窗口">关闭</button> </form> </div> <search aria-label="快速全文检索"> <div id="modal-pagefind"></div> </search> <p style="margin: 0.75rem 0 0; font-size: 0.82rem; color: var(--text-muted); font-family: var(--font-sans);">
+支持输入诗句、总编号（如 318）、敦煌写本号（如 S.0778）或征引典籍名（如 冷斋夜话）；简繁体皆可命中。
+<a href="/search/">前往独立检索页 →</a> </p> </dialog> <script>
+  (function () {
+    var dialog = document.getElementById('search-dialog');
+    var openBtn = document.getElementById('open-search-modal');
+    var initialized = false;
+
+    function loadPagefindUI() {
+      if (initialized) return;
+      initialized = true;
+      var link = document.createElement('link');
+      link.rel = 'stylesheet';
+      link.href = '/pagefind/pagefind-ui.css';
+      document.head.appendChild(link);
+
+      var script = document.createElement('script');
+      script.src = '/pagefind/pagefind-ui.js';
+      script.onload = function () {
+        if (window.PagefindUI) {
+          new window.PagefindUI({
+            element: '#modal-pagefind',
+            showSubResults: true,
+            showImages: false,
+            translations: {
+              placeholder: '输入诗句、编号（001-390）、写本号或引用典籍…',
+              zero_results: '未检索到“SEARCH_TERM”相关诗作。',
+              many_results: '共找到 COUNT 条匹配结果',
+              one_result: '共找到 1 条匹配结果',
+            },
+          });
+          setTimeout(function () {
+            var input = dialog.querySelector('input');
+            if (input) input.focus();
+          }, 60);
+        }
+      };
+      script.onerror = function () {
+        var box = document.getElementById('modal-pagefind');
+        if (box) {
+          box.innerHTML = '<p style="font-size:0.9rem;color:var(--text-muted)">全文索引需在执行静态构建（<code>pnpm run build</code>）后生成。</p>';
+        }
+      };
+      document.body.appendChild(script);
+    }
+
+    function openSearch() {
+      if (!dialog) return;
+      dialog.showModal();
+      loadPagefindUI();
+      var input = dialog.querySelector('input');
+      if (input) input.focus();
+    }
+
+    if (openBtn) openBtn.addEventListener('click', openSearch);
+
+    document.addEventListener('keydown', function (e) {
+      if (e.isComposing) return;
+      var tag = (e.target && e.target.tagName) || '';
+      var inInput = tag === 'INPUT' || tag === 'TEXTAREA' || (e.target && e.target.isContentEditable);
+      if ((e.key === '/' && !inInput) || ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k')) {
+        e.preventDefault();
+        openSearch();
+      }
+    });
+  })();
+</script> <main id="main-content" class="container" tabindex="-1">  <nav class="breadcrumb" aria-label="面包屑导航"> <ol> <li><a href="/">首页</a></li> <li><a href="/tags/">题材索引</a></li> <li aria-current="page">讽世</li> </ol> </nav> <h1>题材：讽世（共 48 首）</h1> <ul class="poem-list"> <li> <a href="/poem/002/" class="poem-item-link"> <span class="poem-item-num">#002</span> <span data-simp="吾富有钱时" data-hant="吾富有錢時"> 吾富有钱时 </span> <span class="poem-item-meta">卷一</span> </a> </li><li> <a href="/poem/006/" class="poem-item-link"> <span class="poem-item-num">#006</span> <span data-simp="他家笑吾贫" data-hant="他家笑吾貧"> 他家笑吾贫 </span> <span class="poem-item-meta">卷一</span> </a> </li><li> <a href="/poem/007/" class="poem-item-link"> <span class="poem-item-num">#007</span> <span data-simp="大有愚痴君" data-hant="大有愚癡君"> 大有愚痴君 </span> <span class="poem-item-meta">卷一</span> </a> </li><li> <a href="/poem/008/" class="poem-item-link"> <span class="poem-item-num">#008</span> <span data-simp="沉沦三恶道" data-hant="沉淪三惡道"> 沉沦三恶道 </span> <span class="poem-item-meta">卷一</span> </a> </li><li> <a href="/poem/024/" class="poem-item-link"> <span class="poem-item-num">#024</span> <span data-simp="观内有妇人" data-hant="觀內有婦人"> 观内有妇人 </span> <span class="poem-item-meta">卷二</span> </a> </li><li> <a href="/poem/028/" class="poem-item-link"> <span class="poem-item-num">#028</span> <span data-simp="佐史非台补" data-hant="佐史非臺補"> 佐史非台补 </span> <span class="poem-item-meta">卷二</span> </a> </li><li> <a href="/poem/030/" class="poem-item-link"> <span class="poem-item-num">#030</span> <span data-simp="当乡何物贵" data-hant="當鄉何物貴"> 当乡何物贵 </span> <span class="poem-item-meta">卷二</span> </a> </li><li> <a href="/poem/035/" class="poem-item-link"> <span class="poem-item-num">#035</span> <span data-simp="杌杌贪生业" data-hant="杌杌貪生業"> 杌杌贪生业 </span> <span class="poem-item-meta">卷二</span> </a> </li><li> <a href="/poem/040/" class="poem-item-link"> <span class="poem-item-num">#040</span> <span data-simp="愚人痴涳涳" data-hant="愚人癡涳涳"> 愚人痴涳涳 </span> <span class="poem-item-meta">卷二</span> </a> </li><li> <a href="/poem/048/" class="poem-item-link"> <span class="poem-item-num">#048</span> <span data-simp="天下恶官职" data-hant="天下惡官職"> 天下恶官职 </span> <span class="poem-item-meta">卷二</span> </a> </li><li> <a href="/poem/069/" class="poem-item-link"> <span class="poem-item-num">#069</span> <span data-simp="虚沾一百年" data-hant="虛沾一百年"> 虚沾一百年 </span> <span class="poem-item-meta">卷二</span> </a> </li><li> <a href="/poem/077/" class="poem-item-link"> <span class="poem-item-num">#077</span> <span data-simp="兄弟义居活" data-hant="兄弟義居活"> 兄弟义居活 </span> <span class="poem-item-meta">卷二</span> </a> </li><li> <a href="/poem/097/" class="poem-item-link"> <span class="poem-item-num">#097</span> <span data-simp="贪暴无用汉" data-hant="貪暴無用漢"> 贪暴无用汉 </span> <span class="poem-item-meta">卷三</span> </a> </li><li> <a href="/poem/102/" class="poem-item-link"> <span class="poem-item-num">#102</span> <span data-simp="官职亦须求" data-hant="官職亦須求"> 官职亦须求 </span> <span class="poem-item-meta">卷三</span> </a> </li><li> <a href="/poem/106/" class="poem-item-link"> <span class="poem-item-num">#106</span> <span data-simp="兀兀身死后" data-hant="兀兀身死後"> 兀兀身死后 </span> <span class="poem-item-meta">卷三</span> </a> </li><li> <a href="/poem/108/" class="poem-item-link"> <span class="poem-item-num">#108</span> <span data-simp="饶你王侯职" data-hant="饒你王侯職"> 饶你王侯职 </span> <span class="poem-item-meta">卷三</span> </a> </li><li> <a href="/poem/126/" class="poem-item-link"> <span class="poem-item-num">#126</span> <span data-simp="天子与你官" data-hant="天子與你官"> 天子与你官 </span> <span class="poem-item-meta">卷三</span> </a> </li><li> <a href="/poem/127/" class="poem-item-link"> <span class="poem-item-num">#127</span> <span data-simp="百姓被欺屈" data-hant="百姓被欺屈"> 百姓被欺屈 </span> <span class="poem-item-meta">卷三</span> </a> </li><li> <a href="/poem/128/" class="poem-item-link"> <span class="poem-item-num">#128</span> <span data-simp="代天理百姓" data-hant="代天理百姓"> 代天理百姓 </span> <span class="poem-item-meta">卷三</span> </a> </li><li> <a href="/poem/129/" class="poem-item-link"> <span class="poem-item-num">#129</span> <span data-simp="天下恶官职" data-hant="天下惡官職"> 天下恶官职 </span> <span class="poem-item-meta">卷三</span> </a> </li><li> <a href="/poem/136/" class="poem-item-link"> <span class="poem-item-num">#136</span> <span data-simp="平生不吃著" data-hant="平生不喫著"> 平生不吃著 </span> <span class="poem-item-meta">卷三</span> </a> </li><li> <a href="/poem/142/" class="poem-item-link"> <span class="poem-item-num">#142</span> <span data-simp="三年作官二年半" data-hant="三年作官二年半"> 三年作官二年半 </span> <span class="poem-item-meta">卷三</span> </a> </li><li> <a href="/poem/144/" class="poem-item-link"> <span class="poem-item-num">#144</span> <span data-simp="六贼俱为患" data-hant="六賊俱爲患"> 六贼俱为患 </span> <span class="poem-item-meta">卷三</span> </a> </li><li> <a href="/poem/207/" class="poem-item-link"> <span class="poem-item-num">#207</span> <span data-simp="有钱莫掣攉" data-hant="有錢莫掣攉"> 有钱莫掣攉 </span> <span class="poem-item-meta">卷四</span> </a> </li><li> <a href="/poem/234/" class="poem-item-link"> <span class="poem-item-num">#234</span> <span data-simp="布施生生富" data-hant="佈施生生富"> 布施生生富 </span> <span class="poem-item-meta">卷四</span> </a> </li><li> <a href="/poem/249/" class="poem-item-link"> <span class="poem-item-num">#249</span> <span data-simp="审看世上人" data-hant="審看世上人"> 审看世上人 </span> <span class="poem-item-meta">卷五</span> </a> </li><li> <a href="/poem/256/" class="poem-item-link"> <span class="poem-item-num">#256</span> <span data-simp="不思身去促" data-hant="不思身去促"> 不思身去促 </span> <span class="poem-item-meta">卷五</span> </a> </li><li> <a href="/poem/264/" class="poem-item-link"> <span class="poem-item-num">#264</span> <span data-simp="夫妇生五男" data-hant="夫婦生五男"> 夫妇生五男 </span> <span class="poem-item-meta">卷五</span> </a> </li><li> <a href="/poem/265/" class="poem-item-link"> <span class="poem-item-num">#265</span> <span data-simp="一岁与百年" data-hant="一歲與百年"> 一岁与百年 </span> <span class="poem-item-meta">卷五</span> </a> </li><li> <a href="/poem/269/" class="poem-item-link"> <span class="poem-item-num">#269</span> <span data-simp="富饶田舍儿" data-hant="富饒田舍兒"> 富饶田舍儿 </span> <span class="poem-item-meta">卷五</span> </a> </li><li> <a href="/poem/273/" class="poem-item-link"> <span class="poem-item-num">#273</span> <span data-simp="仕人作官职" data-hant="仕人作官職"> 仕人作官职 </span> <span class="poem-item-meta">卷五</span> </a> </li><li> <a href="/poem/288/" class="poem-item-link"> <span class="poem-item-num">#288</span> <span data-simp="男女有亦好" data-hant="男女有亦好"> 男女有亦好 </span> <span class="poem-item-meta">卷五</span> </a> </li><li> <a href="/poem/300/" class="poem-item-link"> <span class="poem-item-num">#300</span> <span data-simp="麤行出家儿" data-hant="麤行出家兒"> 麤行出家儿 </span> <span class="poem-item-meta">卷六</span> </a> </li><li> <a href="/poem/314/" class="poem-item-link"> <span class="poem-item-num">#314</span> <span data-simp="世无百年人" data-hant="世無百年人"> 世无百年人 </span> <span class="poem-item-meta">卷六</span> </a> </li><li> <a href="/poem/320/" class="poem-item-link"> <span class="poem-item-num">#320</span> <span data-simp="幸门如鼠穴" data-hant="幸門如鼠穴"> 幸门如鼠穴 </span> <span class="poem-item-meta">卷六</span> </a> </li><li> <a href="/poem/322/" class="poem-item-link"> <span class="poem-item-num">#322</span> <span data-simp="世有一种人" data-hant="世有一種人"> 世有一种人 </span> <span class="poem-item-meta">卷七</span> </a> </li><li> <a href="/poem/331/" class="poem-item-link"> <span class="poem-item-num">#331</span> <span data-simp="福门不肯修" data-hant="福門不肯修"> 福门不肯修 </span> <span class="poem-item-meta">卷七</span> </a> </li><li> <a href="/poem/340/" class="poem-item-link"> <span class="poem-item-num">#340</span> <span data-simp="贪痴不肯舍" data-hant="貪癡不肯舍"> 贪痴不肯舍 </span> <span class="poem-item-meta">卷七</span> </a> </li><li> <a href="/poem/345/" class="poem-item-link"> <span class="poem-item-num">#345</span> <span data-simp="我今一身内" data-hant="我今一身內"> 我今一身内 </span> <span class="poem-item-meta">卷七</span> </a> </li><li> <a href="/poem/350/" class="poem-item-link"> <span class="poem-item-num">#350</span> <span data-simp="俗人道我痴" data-hant="俗人道我癡"> 俗人道我痴 </span> <span class="poem-item-meta">卷七</span> </a> </li><li> <a href="/poem/354/" class="poem-item-link"> <span class="poem-item-num">#354</span> <span data-simp="但令但贪但呼" data-hant="但令但貪但呼"> 但令但贪但呼 </span> <span class="poem-item-meta">卷七</span> </a> </li><li> <a href="/poem/359/" class="poem-item-link"> <span class="poem-item-num">#359</span> <span data-simp="隐去来" data-hant="隱去來"> 隐去来 </span> <span class="poem-item-meta">卷七</span> </a> </li><li> <a href="/poem/360/" class="poem-item-link"> <span class="poem-item-num">#360</span> <span data-simp="教君有男女" data-hant="教君有男女"> 教君有男女 </span> <span class="poem-item-meta">卷七</span> </a> </li><li> <a href="/poem/366/" class="poem-item-link"> <span class="poem-item-num">#366</span> <span data-simp="多缘饶烦恼" data-hant="多緣饒煩惱"> 多缘饶烦恼 </span> <span class="poem-item-meta">卷七</span> </a> </li><li> <a href="/poem/371/" class="poem-item-link"> <span class="poem-item-num">#371</span> <span data-simp="世人重金玉" data-hant="世人重金玉"> 世人重金玉 </span> <span class="poem-item-meta">卷七</span> </a> </li><li> <a href="/poem/372/" class="poem-item-link"> <span class="poem-item-num">#372</span> <span data-simp="王二与世人" data-hant="王二與世人"> 王二与世人 </span> <span class="poem-item-meta">卷七</span> </a> </li><li> <a href="/poem/373/" class="poem-item-link"> <span class="poem-item-num">#373</span> <span data-simp="荣利皆悉争" data-hant="榮利皆悉爭"> 荣利皆悉争 </span> <span class="poem-item-meta">卷七</span> </a> </li><li> <a href="/poem/377/" class="poem-item-link"> <span class="poem-item-num">#377</span> <span data-simp="可笑世间人" data-hant="可笑世間人"> 可笑世间人 </span> <span class="poem-item-meta">卷七</span> </a> </li> </ul>  </main> <footer class="site-footer"> <div class="container footer-inner"> <div> <strong data-simp="王梵志诗集（三百九十首）" data-hant="王梵志詩集（三百九十首）">王梵志诗集（三百九十首）</strong> </div> <div> <span>原诗文献据 </span> <a href="https://github.com/tls-kr/tls-texts" rel="noopener noreferrer">tls-kr/tls-texts</a> <span>（CC BY-SA 4.0）与传世公有领域典籍整理</span> </div> </div> </footer> <script>
+      (function () {
+        var meta = document.querySelector('meta[name="color-scheme"]');
+        var themeButtons = document.querySelectorAll('[data-theme-choice]');
+
+        function getStoredTheme() {
+          try {
+            return localStorage.getItem('color-scheme');
+          } catch (e) {
+            return null;
+          }
+        }
+
+        function syncThemeUI() {
+          var current = getStoredTheme() || 'system';
+          if (meta) {
+            meta.content = current === 'light' || current === 'dark' ? current : 'light dark';
+          }
+          themeButtons.forEach(function (btn) {
+            btn.setAttribute('aria-pressed', btn.dataset.themeChoice === current ? 'true' : 'false');
+          });
+        }
+
+        themeButtons.forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            var choice = btn.dataset.themeChoice;
+            try {
+              if (choice === 'system') {
+                localStorage.removeItem('color-scheme');
+              } else {
+                localStorage.setItem('color-scheme', choice);
+              }
+            } catch (e) {}
+            syncThemeUI();
+          });
+        });
+
+        window.addEventListener('storage', function (e) {
+          if (e.key === 'color-scheme') syncThemeUI();
+          if (e.key === 'wfz-script') applyScript(e.newValue === 'hant' ? 'hant' : 'simp');
+        });
+
+        syncThemeUI();
+
+        // Simplified / Traditional toggle
+        var scriptBtn = document.getElementById('script-toggle');
+
+        function applyScript(mode) {
+          var isHant = mode === 'hant';
+          document.documentElement.lang = isHant ? 'zh-Hant' : 'zh-Hans';
+          document.documentElement.dataset.script = mode;
+          if (scriptBtn) {
+            scriptBtn.setAttribute('aria-pressed', isHant ? 'true' : 'false');
+            scriptBtn.textContent = isHant ? '繁 / 简' : '简 / 繁';
+          }
+          document.querySelectorAll('[data-hant]').forEach(function (el) {
+            if (!el.dataset.simp) {
+              el.dataset.simp = el.textContent || '';
+            }
+            el.textContent = isHant ? el.dataset.hant : el.dataset.simp;
+          });
+        }
+
+        var initialScript = document.documentElement.dataset.script === 'hant' ? 'hant' : 'simp';
+        applyScript(initialScript);
+
+        if (scriptBtn) {
+          scriptBtn.addEventListener('click', function () {
+            var next = document.documentElement.dataset.script === 'hant' ? 'simp' : 'hant';
+            try {
+              localStorage.setItem('wfz-script', next);
+            } catch (e) {}
+            applyScript(next);
+          });
+        }
+      })();
+    </script> <!-- Cloudflare Web Analytics --> <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon="{&quot;token&quot;: &quot;d27286e926914576b45abf945ea5fff8&quot;}"></script> </body> </html>

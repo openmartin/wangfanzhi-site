@@ -1,0 +1,203 @@
+<!DOCTYPE html><html lang="zh-Hans" data-script="simp"> <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="color-scheme" content="light dark"><script>
+  try {
+    var savedTheme = localStorage.getItem('color-scheme');
+    if (savedTheme === 'light' || savedTheme === 'dark') {
+      document.querySelector('meta[name="color-scheme"]').content = savedTheme;
+    }
+    var savedScript = localStorage.getItem('wfz-script');
+    if (savedScript === 'hant') {
+      document.documentElement.lang = 'zh-Hant';
+      document.documentElement.dataset.script = 'hant';
+    } else {
+      document.documentElement.lang = 'zh-Hans';
+      document.documentElement.dataset.script = 'simp';
+    }
+  } catch (e) {}
+</script><title>王梵志诗集（390首全集）｜王梵志白话诗在线阅读与检索</title><meta name="description" content="收录唐初白话诗人王梵志传世诗作 390 首（七卷本），提供按卷与编号浏览、敦煌写本出处、简繁体切换、字词注释、白话译文、他诗他文征引汇编及全站中文检索。"><link rel="canonical" href="https://wangfanzhi.xingzuoshe.cn/"><link rel="sitemap" href="/sitemap-index.xml"><link rel="icon" type="image/svg+xml" href="/favicon.svg"><meta property="og:site_name" content="王梵志诗集"><meta property="og:type" content="website"><meta property="og:title" content="王梵志诗集（390首全集）｜王梵志白话诗在线阅读与检索"><meta property="og:description" content="收录唐初白话诗人王梵志传世诗作 390 首（七卷本），提供按卷与编号浏览、敦煌写本出处、简繁体切换、字词注释、白话译文、他诗他文征引汇编及全站中文检索。"><meta property="og:url" content="https://wangfanzhi.xingzuoshe.cn/"><meta property="og:locale" content="zh_CN"><meta name="twitter:card" content="summary"><meta name="twitter:title" content="王梵志诗集（390首全集）｜王梵志白话诗在线阅读与检索"><meta name="twitter:description" content="收录唐初白话诗人王梵志传世诗作 390 首（七卷本），提供按卷与编号浏览、敦煌写本出处、简繁体切换、字词注释、白话译文、他诗他文征引汇编及全站中文检索。"><script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"王梵志诗集","alternateName":"王梵志詩集","url":"https://wangfanzhi.xingzuoshe.cn/","description":"唐初白话诗人王梵志传世 390 首诗集数字化整理、跨文献征引索引与在线检索引擎。","inLanguage":"zh-Hans","potentialAction":{"@type":"SearchAction","target":"https://wangfanzhi.xingzuoshe.cn/search/?q={search_term_string}","query-input":"required name=search_term_string"}}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"王梵志","alternateName":["梵志","Wang Fanzhi"],"description":"隋末唐初著名通俗白话诗人，生平多见于敦煌藏经洞写本及唐宋禅宗灯录、诗话笔记。","birthDate":"0590","deathDate":"0670"}</script><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8640171181637141" crossorigin="anonymous"></script><link rel="stylesheet" href="/_astro/about.Dv1fq3Sq.css"></head> <body> <a href="#main-content" class="skip-link visually-hidden">跳过导航直达正文</a> <header class="site-header"> <div class="container header-inner"> <a href="/" class="site-brand"> <span class="brand-seal" aria-hidden="true">梵</span> <span data-simp="王梵志诗集" data-hant="王梵志詩集">王梵志诗集</span> </a> <nav aria-label="主导航"> <ul class="nav-links"> <li> <a href="/" aria-current="page" data-simp="总览" data-hant="總覽"> 总览 </a> </li><li> <a href="/volumes/" data-simp="分卷目录" data-hant="分卷目錄"> 分卷目录 </a> </li><li> <a href="/citations/" data-simp="征引汇编" data-hant="徵引彙編"> 征引汇编 </a> </li><li> <a href="/search/" data-simp="全文检索" data-hant="全文檢索"> 全文检索 </a> </li><li> <a href="/about/" data-simp="版本体例" data-hant="版本體例"> 版本体例 </a> </li> </ul> </nav> <div class="header-actions"> <button type="button" id="open-search-modal" class="btn-ghost" aria-label="打开全站检索"> <span data-simp="检索" data-hant="檢索">检索</span> <kbd class="kbd-hint">/</kbd> </button> <button type="button" id="script-toggle" class="btn-ghost" aria-pressed="false" aria-label="切换简体或繁体中文">
+简 / 繁
+</button> <button type="button" class="btn-ghost" popovertarget="reading-settings" aria-label="打开显示设置">
+外观
+</button> </div> </div> </header> <div id="reading-settings" popover="auto" aria-label="显示设置"> <h2 class="settings-title" data-simp="阅读与外观设置" data-hant="閱讀與外觀設置">阅读与外观设置</h2> <div class="settings-group"> <span class="settings-label">配色方案</span> <div class="segmented" role="group" aria-label="配色方案"> <button type="button" data-theme-choice="system" aria-pressed="true">跟随系统</button> <button type="button" data-theme-choice="light" aria-pressed="false">宣纸浅色</button> <button type="button" data-theme-choice="dark" aria-pressed="false">古墨深色</button> </div> </div> </div> <dialog id="search-dialog" class="search-dialog" aria-labelledby="search-dialog-title" closedby="any"> <div class="dialog-header"> <h2 id="search-dialog-title" data-simp="全站检索王梵志诗集" data-hant="全站檢索王梵志詩集">全站检索王梵志诗集</h2> <form method="dialog"> <button type="submit" class="btn-ghost" aria-label="关闭检索窗口">关闭</button> </form> </div> <search aria-label="快速全文检索"> <div id="modal-pagefind"></div> </search> <p style="margin: 0.75rem 0 0; font-size: 0.82rem; color: var(--text-muted); font-family: var(--font-sans);">
+支持输入诗句、总编号（如 318）、敦煌写本号（如 S.0778）或征引典籍名（如 冷斋夜话）；简繁体皆可命中。
+<a href="/search/">前往独立检索页 →</a> </p> </dialog> <script>
+  (function () {
+    var dialog = document.getElementById('search-dialog');
+    var openBtn = document.getElementById('open-search-modal');
+    var initialized = false;
+
+    function loadPagefindUI() {
+      if (initialized) return;
+      initialized = true;
+      var link = document.createElement('link');
+      link.rel = 'stylesheet';
+      link.href = '/pagefind/pagefind-ui.css';
+      document.head.appendChild(link);
+
+      var script = document.createElement('script');
+      script.src = '/pagefind/pagefind-ui.js';
+      script.onload = function () {
+        if (window.PagefindUI) {
+          new window.PagefindUI({
+            element: '#modal-pagefind',
+            showSubResults: true,
+            showImages: false,
+            translations: {
+              placeholder: '输入诗句、编号（001-390）、写本号或引用典籍…',
+              zero_results: '未检索到“SEARCH_TERM”相关诗作。',
+              many_results: '共找到 COUNT 条匹配结果',
+              one_result: '共找到 1 条匹配结果',
+            },
+          });
+          setTimeout(function () {
+            var input = dialog.querySelector('input');
+            if (input) input.focus();
+          }, 60);
+        }
+      };
+      script.onerror = function () {
+        var box = document.getElementById('modal-pagefind');
+        if (box) {
+          box.innerHTML = '<p style="font-size:0.9rem;color:var(--text-muted)">全文索引需在执行静态构建（<code>pnpm run build</code>）后生成。</p>';
+        }
+      };
+      document.body.appendChild(script);
+    }
+
+    function openSearch() {
+      if (!dialog) return;
+      dialog.showModal();
+      loadPagefindUI();
+      var input = dialog.querySelector('input');
+      if (input) input.focus();
+    }
+
+    if (openBtn) openBtn.addEventListener('click', openSearch);
+
+    document.addEventListener('keydown', function (e) {
+      if (e.isComposing) return;
+      var tag = (e.target && e.target.tagName) || '';
+      var inInput = tag === 'INPUT' || tag === 'TEXTAREA' || (e.target && e.target.isContentEditable);
+      if ((e.key === '/' && !inInput) || ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k')) {
+        e.preventDefault();
+        openSearch();
+      }
+    });
+  })();
+</script> <main id="main-content" class="container" tabindex="-1">  <section class="card" style="margin-bottom: 2rem;"> <div class="poem-meta-bar"> <span class="badge-num">共 390 首</span> <span>分 7 卷编次</span> <span>·</span> <span>已录征引诗篇 27 首</span> </div> <h1 data-simp="王梵志诗集（三百九十首）" data-hant="王梵志詩集（三百九十首）">
+王梵志诗集（三百九十首）
+</h1> <p class="prose" style="color: var(--text-muted); margin-bottom: 1.25rem;">
+王梵志活跃于隋末唐初，以浅近俚俗的口语写诗劝世，被誉为中国白话诗之鼻祖。其作品在宋代以后渐佚，至清末敦煌藏经洞写本重现于世，与唐宋诗话、禅宗语录辑佚相合，共得存诗三百九十首。本站按七卷编次收录全部原诗，支持简繁切换、全文检索与后世诗文征引溯源。
+</p> <form id="jump-poem-form" style="display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center; font-family: var(--font-sans);"> <label for="jump-num" style="font-size: 0.9rem; font-weight: 600;">按编号直达：</label> <input id="jump-num" type="number" min="1" max="390" placeholder="输入 1 - 390" required style="width: 9rem; padding: 0.4rem 0.65rem; border: 1px solid var(--border); border-radius: var(--radius); background: var(--bg-page); color: var(--text-main);"> <button type="submit" class="btn-ghost">前往该首</button> <a href="/search/" class="btn-ghost" style="text-decoration: none;">进入全文检索</a> <a href="/citations/" class="btn-ghost" style="text-decoration: none;">浏览他诗文征引</a> </form> </section> <section style="margin-bottom: 2.5rem;"> <h2>名篇导读</h2> <ul class="poem-list"> <li> <a href="/poem/001/" class="poem-item-link"> <span class="poem-item-num">#001</span> <span data-simp="遥看世间人" data-hant="遙看世間人"> 遥看世间人 </span> <span class="poem-item-meta"> 卷一  · 1条征引 </span> </a> </li><li> <a href="/poem/002/" class="poem-item-link"> <span class="poem-item-num">#002</span> <span data-simp="吾富有钱时" data-hant="吾富有錢時"> 吾富有钱时 </span> <span class="poem-item-meta"> 卷一  · 1条征引 </span> </a> </li><li> <a href="/poem/006/" class="poem-item-link"> <span class="poem-item-num">#006</span> <span data-simp="他家笑吾贫" data-hant="他家笑吾貧"> 他家笑吾贫 </span> <span class="poem-item-meta"> 卷一  </span> </a> </li><li> <a href="/poem/298/" class="poem-item-link"> <span class="poem-item-num">#298</span> <span data-simp="我昔未生时" data-hant="我昔未生時"> 我昔未生时 </span> <span class="poem-item-meta"> 卷六  · 3条征引 </span> </a> </li><li> <a href="/poem/314/" class="poem-item-link"> <span class="poem-item-num">#314</span> <span data-simp="世无百年人" data-hant="世無百年人"> 世无百年人 </span> <span class="poem-item-meta"> 卷六  · 3条征引 </span> </a> </li><li> <a href="/poem/317/" class="poem-item-link"> <span class="poem-item-num">#317</span> <span data-simp="他人骑大马" data-hant="他人騎大馬"> 他人骑大马 </span> <span class="poem-item-meta"> 卷六  · 1条征引 </span> </a> </li><li> <a href="/poem/318/" class="poem-item-link"> <span class="poem-item-num">#318</span> <span data-simp="城外土馒头" data-hant="城外土饅頭"> 城外土馒头 </span> <span class="poem-item-meta"> 卷六  · 4条征引 </span> </a> </li><li> <a href="/poem/319/" class="poem-item-link"> <span class="poem-item-num">#319</span> <span data-simp="梵志翻著袜" data-hant="梵志翻著襪"> 梵志翻著袜 </span> <span class="poem-item-meta"> 卷六  · 3条征引 </span> </a> </li> </ul> </section> <section style="margin-bottom: 2.5rem;"> <div style="display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 0.75rem;"> <h2 style="margin: 0;">分卷目录</h2> <a href="/volumes/" style="font-family: var(--font-sans); font-size: 0.9rem;">查看全部分卷 →</a> </div> <div class="grid-3"> <article class="card"> <div class="poem-meta-bar"> <span class="badge-num"> 001–020 </span> <span>20 首</span> </div> <h3 style="margin: 0.25rem 0 0.5rem;"> <a href="/volumes/juan-1/" style="text-decoration: none; color: var(--text-main);"> 卷一 </a> </h3> <p style="margin: 0; font-size: 0.92rem; color: var(--text-muted);"> 对应敦煌写本王梵志诗集原卷第一部分（前接《王梵志诗集序》），多写生死无常、世态炎凉与因果劝善，通俗浅白，警策世人。 </p> </article><article class="card"> <div class="poem-meta-bar"> <span class="badge-num"> 021–079 </span> <span>59 首</span> </div> <h3 style="margin: 0.25rem 0 0.5rem;"> <a href="/volumes/juan-2/" style="text-decoration: none; color: var(--text-main);"> 卷二 </a> </h3> <p style="margin: 0; font-size: 0.92rem; color: var(--text-muted);"> 多论居家处世、孝养父母、尊师重道、交友慎言及戒贪持戒之理，兼具儒家伦常与佛教劝善色彩。 </p> </article><article class="card"> <div class="poem-meta-bar"> <span class="badge-num"> 080–151 </span> <span>72 首</span> </div> <h3 style="margin: 0.25rem 0 0.5rem;"> <a href="/volumes/juan-3/" style="text-decoration: none; color: var(--text-main);"> 卷三 </a> </h3> <p style="margin: 0; font-size: 0.92rem; color: var(--text-muted);"> 承续伦理教诫与世相讽喻，涉及邻里相处、官吏役赋、耕织劳作与修福避祸，反映唐代民间社会风貌。 </p> </article><article class="card"> <div class="poem-meta-bar"> <span class="badge-num"> 152–243 </span> <span>92 首</span> </div> <h3 style="margin: 0.25rem 0 0.5rem;"> <a href="/volumes/juan-4/" style="text-decoration: none; color: var(--text-main);"> 卷四 </a> </h3> <p style="margin: 0; font-size: 0.92rem; color: var(--text-muted);"> 卷帙最繁，多为五言短章，兼含劝学、惜时、安贫、忍辱及讽刺世俗虚妄之作，语浅意深。 </p> </article><article class="card"> <div class="poem-meta-bar"> <span class="badge-num"> 244–295 </span> <span>52 首</span> </div> <h3 style="margin: 0.25rem 0 0.5rem;"> <a href="/volumes/juan-5/" style="text-decoration: none; color: var(--text-main);"> 卷五 </a> </h3> <p style="margin: 0; font-size: 0.92rem; color: var(--text-muted);"> 多发禅理玄思与破执之论，包含“他人骑大马”“城外土馒头”“世无百年人”等千古名篇。 </p> </article><article class="card"> <div class="poem-meta-bar"> <span class="badge-num"> 296–321 </span> <span>26 首</span> </div> <h3 style="margin: 0.25rem 0 0.5rem;"> <a href="/volumes/juan-6/" style="text-decoration: none; color: var(--text-main);"> 卷六 </a> </h3> <p style="margin: 0; font-size: 0.92rem; color: var(--text-muted);"> 辑录传世文献、宋代笔记诗话与唐五代禅宗灯录所载王梵志逸诗，与寒山、拾得及禅门公案多有互见。 </p> </article><article class="card"> <div class="poem-meta-bar"> <span class="badge-num"> 322–390 </span> <span>69 首</span> </div> <h3 style="margin: 0.25rem 0 0.5rem;"> <a href="/volumes/juan-7/" style="text-decoration: none; color: var(--text-main);"> 卷七 </a> </h3> <p style="margin: 0; font-size: 0.92rem; color: var(--text-muted);"> 补遗辑录诸家新出敦煌写本及晚出残卷所见王梵志诗，完善三百九十首全集规模。 </p> </article> </div> </section> <section> <h2>题材索引</h2> <div style="display: flex; flex-wrap: wrap; gap: 0.5rem;"> <a href="/tags/%E5%8A%9D%E4%B8%96/" class="badge-tag"> 劝世（231）
+</a><a href="/tags/%E7%94%9F%E6%AD%BB%E6%97%A0%E5%B8%B8/" class="badge-tag"> 生死无常（144）
+</a><a href="/tags/%E8%B4%AB%E5%AF%8C/" class="badge-tag"> 贫富（99）
+</a><a href="/tags/%E4%BD%9B%E7%90%86/" class="badge-tag"> 佛理（93）
+</a><a href="/tags/%E5%AD%9D%E9%81%93%E4%BC%A6%E7%90%86/" class="badge-tag"> 孝道伦理（51）
+</a><a href="/tags/%E8%AE%BD%E4%B8%96/" class="badge-tag"> 讽世（48）
+</a><a href="/tags/%E5%A4%84%E4%B8%96/" class="badge-tag"> 处世（23）
+</a><a href="/tags/%E7%A6%85%E7%90%86/" class="badge-tag"> 禅理（4）
+</a><a href="/tags/%E8%B5%8B%E5%BD%B9%E8%8B%A6/" class="badge-tag"> 赋役苦（2）
+</a><a href="/tags/%E5%AE%89%E8%B4%AB/" class="badge-tag"> 安贫（2）
+</a><a href="/tags/%E6%88%92%E6%9D%80/" class="badge-tag"> 戒杀（2）
+</a><a href="/tags/%E8%91%AC%E4%BF%97/" class="badge-tag"> 葬俗（1）
+</a><a href="/tags/%E4%B8%96%E6%80%81%E7%82%8E%E5%87%89/" class="badge-tag"> 世态炎凉（1）
+</a><a href="/tags/%E4%BF%AE%E7%A6%8F/" class="badge-tag"> 修福（1）
+</a><a href="/tags/%E6%88%92%E8%B4%AA/" class="badge-tag"> 戒贪（1）
+</a><a href="/tags/%E9%97%AE%E5%A4%A9/" class="badge-tag"> 问天（1）
+</a><a href="/tags/%E6%80%A8%E4%B8%96/" class="badge-tag"> 怨世（1）
+</a><a href="/tags/%E5%93%B2%E7%90%86/" class="badge-tag"> 哲理（1）
+</a><a href="/tags/%E6%85%88%E6%82%B2/" class="badge-tag"> 慈悲（1）
+</a><a href="/tags/%E5%9B%A0%E6%9E%9C/" class="badge-tag"> 因果（1）
+</a><a href="/tags/%E8%87%AA%E5%BA%8F/" class="badge-tag"> 自序（1）
+</a><a href="/tags/%E7%9F%A5%E8%B6%B3/" class="badge-tag"> 知足（1）
+</a><a href="/tags/%E8%AD%A6%E4%B8%96/" class="badge-tag"> 警世（1）
+</a><a href="/tags/%E7%A0%B4%E6%89%A7/" class="badge-tag"> 破执（1）
+</a><a href="/tags/%E6%94%BF%E6%B2%BB%E5%AF%93%E8%A8%80/" class="badge-tag"> 政治寓言（1）
+</a><a href="/tags/%E5%8A%9D%E5%96%84/" class="badge-tag"> 劝善（1）
+</a> </div> </section> <script>
+    document.getElementById('jump-poem-form')?.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var input = document.getElementById('jump-num');
+      if (!input) return;
+      var num = parseInt(input.value, 10);
+      if (num >= 1 && num <= 390) {
+        var slug = String(num).padStart(3, '0');
+        window.location.href = '/poem/' + slug + '/';
+      }
+    });
+  </script>  </main> <footer class="site-footer"> <div class="container footer-inner"> <div> <strong data-simp="王梵志诗集（三百九十首）" data-hant="王梵志詩集（三百九十首）">王梵志诗集（三百九十首）</strong> </div> <div> <span>原诗文献据 </span> <a href="https://github.com/tls-kr/tls-texts" rel="noopener noreferrer">tls-kr/tls-texts</a> <span>（CC BY-SA 4.0）与传世公有领域典籍整理</span> </div> </div> </footer> <script>
+      (function () {
+        var meta = document.querySelector('meta[name="color-scheme"]');
+        var themeButtons = document.querySelectorAll('[data-theme-choice]');
+
+        function getStoredTheme() {
+          try {
+            return localStorage.getItem('color-scheme');
+          } catch (e) {
+            return null;
+          }
+        }
+
+        function syncThemeUI() {
+          var current = getStoredTheme() || 'system';
+          if (meta) {
+            meta.content = current === 'light' || current === 'dark' ? current : 'light dark';
+          }
+          themeButtons.forEach(function (btn) {
+            btn.setAttribute('aria-pressed', btn.dataset.themeChoice === current ? 'true' : 'false');
+          });
+        }
+
+        themeButtons.forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            var choice = btn.dataset.themeChoice;
+            try {
+              if (choice === 'system') {
+                localStorage.removeItem('color-scheme');
+              } else {
+                localStorage.setItem('color-scheme', choice);
+              }
+            } catch (e) {}
+            syncThemeUI();
+          });
+        });
+
+        window.addEventListener('storage', function (e) {
+          if (e.key === 'color-scheme') syncThemeUI();
+          if (e.key === 'wfz-script') applyScript(e.newValue === 'hant' ? 'hant' : 'simp');
+        });
+
+        syncThemeUI();
+
+        // Simplified / Traditional toggle
+        var scriptBtn = document.getElementById('script-toggle');
+
+        function applyScript(mode) {
+          var isHant = mode === 'hant';
+          document.documentElement.lang = isHant ? 'zh-Hant' : 'zh-Hans';
+          document.documentElement.dataset.script = mode;
+          if (scriptBtn) {
+            scriptBtn.setAttribute('aria-pressed', isHant ? 'true' : 'false');
+            scriptBtn.textContent = isHant ? '繁 / 简' : '简 / 繁';
+          }
+          document.querySelectorAll('[data-hant]').forEach(function (el) {
+            if (!el.dataset.simp) {
+              el.dataset.simp = el.textContent || '';
+            }
+            el.textContent = isHant ? el.dataset.hant : el.dataset.simp;
+          });
+        }
+
+        var initialScript = document.documentElement.dataset.script === 'hant' ? 'hant' : 'simp';
+        applyScript(initialScript);
+
+        if (scriptBtn) {
+          scriptBtn.addEventListener('click', function () {
+            var next = document.documentElement.dataset.script === 'hant' ? 'simp' : 'hant';
+            try {
+              localStorage.setItem('wfz-script', next);
+            } catch (e) {}
+            applyScript(next);
+          });
+        }
+      })();
+    </script> <!-- Cloudflare Web Analytics --> <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon="{&quot;token&quot;: &quot;d27286e926914576b45abf945ea5fff8&quot;}"></script> </body> </html>
